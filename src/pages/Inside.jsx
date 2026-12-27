@@ -1,0 +1,97 @@
+import { useState } from "react";
+import { asset, Icon } from "../components/FarmUI";
+
+export default function Inside({ onChat }) {
+  const [product, setProduct] = useState("wide");
+  return (
+    <>
+        <section className="assistant-strip" data-preview="assistant">
+          <button className="assistant-message" onClick={() => onChat()}>
+            안녕하세요, 팜이에요!
+            <br />
+            궁금한 게 있으시면 말씀해 주세요!
+          </button>
+          <button
+            className="fami-button"
+            aria-label="AI 팜이에게 상담하기"
+            onClick={() => onChat()}
+          >
+            <img src={asset + "fami.webp"} alt="팜이" width="100" height="121" />
+          </button>
+        </section>
+        <section
+          className="products section-pad"
+          id="products"
+          data-preview="products"
+          aria-labelledby="products-title"
+        >
+          <h2 id="products-title">
+            집 안에 들이는
+            <br />
+            작은 우리 정원
+          </h2>
+          <p className="section-description">
+            집에서 채소를 키우는 방법과
+            <br />
+            미니팜의 제품 구조를 살펴보세요.
+          </p>
+          <div className="product-card">
+            <div
+              className="product-tabs"
+              role="tablist"
+              aria-label="미니팜 제품"
+            >
+              {[
+                ["wide", "Wide · 12구"],
+                ["slim", "Slim · 6구"],
+              ].map(([key, label]) => (
+                <button
+                  key={key}
+                  role="tab"
+                  aria-selected={product === key}
+                  onClick={() => setProduct(key)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <div className="product-picture">
+              {product === "wide" ? (
+                <img
+                  src={asset + "wide-product.png"}
+                  width="265" height="205"
+                  alt="채소가 자라는 와이드 12구 미니팜"
+                />
+              ) : (
+                <div className="missing-product">
+                  <Icon name="pot" size={60} />
+                  <strong>Slim · 6구</strong>
+                  <span>슬림 제품 사진 준비 중</span>
+                </div>
+              )}
+            </div>
+            <h3>
+              {product === "wide"
+                ? "채소를 넉넉하게, Wide"
+                : "작은 공간에도, Slim"}
+            </h3>
+            <p>
+              {product === "wide" ? (
+                <>
+                  여러 채소를 기르고 싶다면 12구 와이드형.
+                  <br />
+                  우리 집 공간과 재배 규모에 맞춰 골라보세요.
+                </>
+              ) : (
+                <>
+                  6구 슬림형을 선택했어요.
+                  <br />
+                  별도 제품 사진과 상세 사양은 제공되지 않았습니다.
+                </>
+              )}
+            </p>
+          </div>
+        </section>
+    </>
+  );
+}

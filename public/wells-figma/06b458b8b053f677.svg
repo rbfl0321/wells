@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="253.614" height="253.614" viewBox="0 0 253.614 253.614" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Wells / Control / Water Level Wave" clip-path="url(#clip0_0_39)">
+<path id="Vector" d="M-6.83862e-05 101.202C42.2689 115.833 84.5379 115.833 126.807 101.202C169.076 86.5701 211.345 86.5701 253.614 101.202V253.614H-6.83862e-05V101.202Z" fill="url(#paint0_linear_0_39)" fill-opacity="0.65"/>
+<path id="Vector_2" d="M254 92.7124C211.667 102.832 169.333 102.832 127 92.7124C84.6667 82.593 42.3333 82.593 0 92.7124V198.123H254V92.7124Z" fill="url(#paint1_linear_0_39)" fill-opacity="0.65"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_39" x1="155" y1="352.123" x2="155" y2="98.6227" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#C9E8D2"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_39" x1="98.7641" y1="186.123" x2="98.7641" y2="47.6228" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#C9E8D2"/>
+</linearGradient>
+<clipPath id="clip0_0_39">
+<rect width="253.614" height="253.614" fill="white"/>
+</clipPath>
+</defs>
+</svg>

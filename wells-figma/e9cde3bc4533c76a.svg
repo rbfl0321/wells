@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="ICON / LOCK" opacity="0.4">
+<path id="Vector" d="M10.5 15.75H25.5C27.1569 15.75 28.5 17.0931 28.5 18.75V28.5C28.5 30.1569 27.1569 31.5 25.5 31.5H10.5C8.84315 31.5 7.5 30.1569 7.5 28.5V18.75C7.5 17.0931 8.84315 15.75 10.5 15.75Z" stroke-width="2" stroke="#2F8F4E"/>
+<path id="Vector_2" d="M12 15.75V11.25C12 7.95 14.7 5.25 18 5.25C21.3 5.25 24 7.95 24 11.25V15.75" stroke-width="2" stroke-linecap="round" stroke="#2F8F4E"/>
+<g id="Vector_3">
+<use xlink:href="#stroke0_0_253" fill="#239447"/>
+<mask id="stroke1_0_253" fill="white">
+<use xlink:href="#stroke0_0_253"/>
+</mask>
+<path d="M19.725 23.25C19.725 24.2027 18.9527 24.975 18 24.975C17.0473 24.975 16.275 24.2027 16.275 23.25C16.275 22.2973 17.0473 21.525 18 21.525C18.9527 21.525 19.725 22.2973 19.725 23.25Z" stroke-width="2" stroke="#2F8F4E" mask="url(#stroke1_0_253)"/>
+</g>
+<path id="Vector_4" d="M18 24.75V27.75" stroke-width="2" stroke-linecap="round" stroke="#2F8F4E"/>
+</g>
+<defs>
+<path id="stroke0_0_253" d="M18 24.975C18.9527 24.975 19.725 24.2027 19.725 23.25C19.725 22.2973 18.9527 21.525 18 21.525C17.0473 21.525 16.275 22.2973 16.275 23.25C16.275 24.2027 17.0473 24.975 18 24.975Z"/>
+</defs>
+</svg>

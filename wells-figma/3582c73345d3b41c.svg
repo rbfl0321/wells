@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="144.972" height="20.527" viewBox="0 0 144.972 20.527" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Slider" clip-path="url(#clip0_0_44)">
+<rect id="Rail" x="3.89124e-06" y="8.98089" width="144.972" height="2.56588" rx="1.28294" fill="#E1E6E2"/>
+<rect id="Fill" x="3.89124e-06" y="8.98089" width="72.486" height="2.56588" rx="1.28294" fill="#239447"/>
+<circle id="Ellipse" cx="70.6532" cy="10.2635" r="4.98597" fill="#239447"/>
+</g>
+<defs>
+<clipPath id="clip0_0_44">
+<rect width="144.972" height="20.527" fill="white"/>
+</clipPath>
+</defs>
+</svg>
