@@ -1,0 +1,11 @@
+.dev.vars
+.dev.vars.local
+.env.local
+.env.*.local
+.wrangler/
+worker-dist/
+
+# Generated dependencies and local build artifacts
+node_modules/
+dist/
+.DS_Store
