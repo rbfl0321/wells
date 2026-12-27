@@ -82,7 +82,7 @@ function Component() {
       <WellsNavigationMenuRow className="absolute block cursor-pointer h-[56px] left-[24px] overflow-clip top-[428px] w-[347px]" />
       <a className="absolute block cursor-pointer h-[56px] left-[24px] overflow-clip top-[493px] w-[347px]" data-node-id="394:3288" data-name="메뉴 / 자주 묻는 질문 (FAQ)">
         <p className="[word-break:break-word] absolute font-['Noto_Sans_KR:Medium'] font-medium leading-[normal] left-0 text-[#202d25] text-[15px] text-left top-[17px] whitespace-nowrap" data-node-id="I394:3288;394:3275">
-          1:1 문의 / 내역 조회
+          문의 예시 / 내역 조회
         </p>
         <p className="[word-break:break-word] absolute font-['Noto_Sans_KR:Regular'] font-normal h-[28px] leading-[normal] left-[329px] text-[#202d25] text-[22px] text-left top-[15px] w-[16px]" data-node-id="I394:3288;394:3276">
           ›
@@ -155,9 +155,9 @@ function Component() {
           내 기기 관리에서 새 미니팜 등록을 선택해 주세요.
         </p>
       </div>
-      <a className="absolute bg-[#14452b] content-stretch cursor-pointer flex h-[52px] items-center justify-center left-[24px] rounded-[26px] top-[640px] w-[342px]" data-node-id="468:1789" data-name="1:1 문의하기">
+      <a className="absolute bg-[#14452b] content-stretch cursor-pointer flex h-[52px] items-center justify-center left-[24px] rounded-[26px] top-[640px] w-[342px]" data-node-id="468:1789" data-name="문의 예시하기">
         <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[22px] relative shrink-0 text-[16px] text-center text-white tracking-[-2%] whitespace-nowrap" data-node-id="I468:1789;519:2120">
-          1:1 문의하기
+          문의 예시하기
         </p>
       </a>
     </div>
@@ -166,137 +166,4 @@ function Component() {
 
 return Component;
 })();
-// (2) 1:1 문의 [모바일] · Figma 468:1791
-const S468_1791 = (() => {
-function Component() {
-  return (
-    <div className="bg-white relative size-full" data-node-id="468:1791" data-name="(2) 1:1 문의 [모바일]">
-      <a className="[word-break:break-word] absolute content-stretch cursor-pointer flex gap-[12px] items-center leading-[1.5] left-[24px] text-[#202d25] top-[28px] w-[342px]" data-node-id="468:1793" data-name="Wells / Navigation / Screen Header">
-        <p className="font-['Noto_Sans_KR:Regular'] font-normal relative shrink-0 text-[22px] text-left whitespace-nowrap" data-node-id="I468:1793;394:2396">
-          ‹
-        </p>
-        <p className="font-['Noto_Sans_KR:Bold'] font-bold relative shrink-0 text-[18px] text-center w-[310px]" data-node-id="I468:1793;394:2397">
-          1:1 문의
-        </p>
-      </a>
-      <div className="[word-break:break-word] absolute font-['Noto_Sans_KR:Bold'] font-bold leading-[0] left-[24px] text-[#202d25] text-[23px] top-[96px] w-[342px]" data-node-id="468:1796">
-        <p className="leading-[normal] mb-0">팜이와 웰스에</p>
-        <p className="leading-[normal]">궁금한 점을 남겨주세요</p>
-      </div>
-      <p className="[word-break:break-word] absolute font-['Noto_Sans_KR:Medium'] font-medium leading-[normal] left-[24px] text-[#202d25] text-[13px] top-[200px] w-[342px]" data-node-id="468:1797">
-        문의 제목
-      </p>
-      <div className="absolute bg-[#f3f5f4] h-[52px] left-[24px] overflow-clip rounded-[12px] top-[228px] w-[342px]" data-node-id="468:1798" data-name="Wells / Form / Input Field">
-        <p className="[word-break:break-word] absolute font-['Noto_Sans_KR:Regular'] font-normal leading-[21px] left-[16px] text-[#59665d] text-[14px] top-[15px] whitespace-nowrap" data-node-id="I468:1798;394:2210">
-          제목을 입력해 주세요.
-        </p>
-      </div>
-      <div className="absolute bg-[#f3f5f4] h-[166px] left-[24px] overflow-clip rounded-[12px] top-[305px] w-[342px]" data-node-id="468:1800" data-name="문의 내용 입력">
-        <p className="[word-break:break-word] absolute font-['Noto_Sans_KR:Regular'] font-normal leading-[normal] left-[16px] text-[#59665d] text-[14px] top-[16px] w-[310px]" data-node-id="468:1801">
-          문의 내용을 입력해 주세요.
-        </p>
-      </div>
-      <p className="[word-break:break-word] absolute font-['Noto_Sans_KR:Regular'] font-normal leading-[normal] left-[24px] text-[#59665d] text-[12px] top-[485px] w-[342px]" data-node-id="468:1802">
-        답변은 문의 내역에서 확인할 수 있어요.
-      </p>
-      <a className="absolute bg-[#14452b] content-stretch cursor-pointer flex h-[52px] items-center justify-center left-[24px] rounded-[26px] top-[545px] w-[342px]" data-node-id="468:1803" data-name="문의 접수하기">
-        <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[22px] relative shrink-0 text-[16px] text-center text-white tracking-[-2%] whitespace-nowrap" data-node-id="I468:1803;519:2120">
-          문의 접수하기
-        </p>
-      </a>
-    </div>
-  );
-}
-
-return Component;
-})();
-// (3) 문의 접수 완료 [모바일] · Figma 468:1805
-const S468_1805 = (() => {
-const assetPathPrefix = import.meta.env.BASE_URL + "wells-figma";
-const img = `${assetPathPrefix}/67166fd24a8df890.png`;
-
-function Wells158X({ className }: { className?: string }) {
-  return (
-    <div className={className || "relative size-[158px]"} data-node-id="394:3161" data-name="Wells / 이미지 · 팜이 / 팜이 캐릭터 · 158x158">
-      <div className="absolute left-0 size-[158px] top-0" data-node-id="394:3160" data-name="팜이">
-        <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={img} />
-      </div>
-    </div>
-  );
-}
-
-function Component() {
-  return (
-    <div className="bg-gradient-to-t from-[#f5fcf6] from-[1.248%] relative size-full to-[64.872%] to-white" data-node-id="468:1805" data-name="(3) 문의 접수 완료 [모바일]">
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Noto_Sans_KR:Medium'] font-medium leading-[24px] left-[195px] text-[#202d25] text-[17px] text-center top-[35px] tracking-[-1%] w-[342px]" data-node-id="468:1806">
-        문의 접수 완료
-      </p>
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Noto_Sans_KR:Bold'] font-bold leading-[38px] left-[195px] text-[#202d25] text-[28px] text-center top-[317px] tracking-[-1%] w-[342px]" data-node-id="468:1807">
-        문의가 접수됐어요!
-      </p>
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Noto_Sans_KR:Regular'] font-normal leading-[20px] left-[195px] text-[#59665d] text-[14px] text-center top-[373px] tracking-[-1%] w-[318px]" data-node-id="468:1808">
-        문의 내역에서 답변을 확인할 수 있어요. (체험 화면)
-      </p>
-      <a className="absolute bg-[#14452b] content-stretch cursor-pointer flex h-[44px] items-center justify-center left-[24px] rounded-[9999px] top-[536px] w-[330px]" data-node-id="468:1809" data-name="Wells / 공통 버튼">
-        <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[20px] relative shrink-0 text-[15px] text-[color:var(--neutral-pure-white,white)] text-left tracking-[-1%] whitespace-nowrap" data-node-id="I468:1809;519:2122">
-          고객센터 돌아가기
-        </p>
-      </a>
-      <a className="absolute bg-[#e7f6eb] content-stretch cursor-pointer flex h-[52px] items-center justify-center left-[24px] rounded-[9999px] top-[596px] w-[330px]" data-node-id="468:1810" data-name="Wells / Button / Product">
-        <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[24px] relative shrink-0 text-[#14452b] text-[17px] text-left tracking-[-1%] whitespace-nowrap" data-node-id="I468:1810;519:2124">
-          홈으로 돌아가기
-        </p>
-      </a>
-      <Wells158X className="absolute left-[116px] size-[158px] top-[131px]" />
-    </div>
-  );
-}
-
-return Component;
-})();
-// (4) 전화 상담 안내 [모바일] · Figma 476:1715
-const S476_1715 = (() => {
-const assetPathPrefix = import.meta.env.BASE_URL + "wells-figma";
-const img = `${assetPathPrefix}/67166fd24a8df890.png`;
-
-function Wells158X({ className }: { className?: string }) {
-  return (
-    <div className={className || "relative size-[158px]"} data-node-id="394:3161" data-name="Wells / 이미지 · 팜이 / 팜이 캐릭터 · 158x158">
-      <div className="absolute left-0 size-[158px] top-0" data-node-id="394:3160" data-name="팜이">
-        <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={img} />
-      </div>
-    </div>
-  );
-}
-
-function Component() {
-  return (
-    <div className="bg-gradient-to-t from-[#f5fcf6] from-[1.248%] relative size-full to-[64.872%] to-white" data-node-id="476:1715" data-name="(4) 전화 상담 안내 [모바일]">
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Noto_Sans_KR:Medium'] font-medium leading-[24px] left-[195px] text-[#202d25] text-[17px] text-center top-[35px] tracking-[-1%] w-[342px]" data-node-id="476:1716">
-        전화 상담 안내
-      </p>
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Noto_Sans_KR:Bold'] font-bold leading-[38px] left-[195px] text-[#202d25] text-[28px] text-center top-[317px] tracking-[-1%] w-[342px]" data-node-id="476:1717">
-        1588-4113
-      </p>
-      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Noto_Sans_KR:Regular'] font-normal leading-[20px] left-[195px] text-[#59665d] text-[14px] text-center top-[373px] tracking-[-1%] w-[318px]" data-node-id="476:1718">
-        평일 09:00~18:00 · 토요일 09:00~13:00
-      </p>
-      <a className="absolute bg-[#14452b] content-stretch cursor-pointer flex h-[44px] items-center justify-center left-[24px] rounded-[9999px] top-[536px] w-[330px]" data-node-id="476:1719" data-name="Wells / 공통 버튼">
-        <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[20px] relative shrink-0 text-[15px] text-[color:var(--neutral-pure-white,white)] text-left tracking-[-1%] whitespace-nowrap" data-node-id="I476:1719;519:2122">
-          고객센터 돌아가기
-        </p>
-      </a>
-      <a className="absolute bg-[#e7f6eb] content-stretch cursor-pointer flex h-[52px] items-center justify-center left-[24px] rounded-[9999px] top-[596px] w-[330px]" data-node-id="476:1720" data-name="Wells / Button / Product">
-        <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[24px] relative shrink-0 text-[#14452b] text-[17px] text-left tracking-[-1%] whitespace-nowrap" data-node-id="I476:1720;519:2124">
-          홈으로 돌아가기
-        </p>
-      </a>
-      <Wells158X className="absolute left-[116px] size-[158px] top-[131px]" />
-    </div>
-  );
-}
-
-return Component;
-})();
-
-export const screens = {"389:12869":S389_12869,"468:1773":S468_1773,"468:1791":S468_1791,"468:1805":S468_1805,"476:1715":S476_1715};
+export const screens = {'389:12869':S389_12869, '468:1773':S468_1773};

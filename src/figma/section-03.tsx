@@ -23,7 +23,7 @@ type WellsAuthSwitchPromptProps = {
 function WellsAuthSwitchPrompt({ className, type = "Link with tagline" }: WellsAuthSwitchPromptProps) {
   return (
     <div className={className || '[word-break:break-word] content-stretch flex flex-col font-["Pretendard:Regular"] gap-[4px] items-center leading-[1.5] not-italic overflow-clip relative w-[342px]'} data-node-id="394:1233">
-      <p className="relative shrink-0 text-[#59665d] text-[13px] whitespace-pre" data-node-id="394:1231">{`이미 함께하고 있나요?  로그인하기`}</p>
+      <p className="relative shrink-0 text-[#59665d] text-[13px] whitespace-pre" data-node-id="394:1231">{`가상 기기로 체험하기`}</p>
       <p className="relative shrink-0 text-[#117539] text-[10px] whitespace-nowrap" data-node-id="394:1232">
         YOUR LITTLE GREEN WORLD
       </p>

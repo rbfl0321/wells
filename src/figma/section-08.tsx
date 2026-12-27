@@ -45,7 +45,7 @@ function Component() {
             <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEpSetting} />
           </div>
           <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium h-[16px] leading-[1.45] relative shrink-0 text-[#59665d] text-[11px] text-left tracking-[-1%] w-[53px]" data-node-id="389:11829">
-            프로필 수정
+            샘플 프로필
           </p>
         </div>
         <div className="content-stretch flex flex-col items-start p-[20px] relative rounded-[12px] shrink-0 w-full" data-node-id="529:2639" style={{ backgroundImage: "linear-gradient(250.8011516050167deg, rgb(239, 247, 233) 2.0402%, rgba(255, 255, 255, 0.6) 39.228%, rgb(239, 247, 233) 99.147%)" }} data-name="프로필 통합 카드">
@@ -118,9 +118,9 @@ function Component() {
       </div>
       <div className="absolute content-stretch flex flex-col gap-[10px] items-start left-[24px] rounded-[20px] top-[655px] w-[341px]" data-node-id="389:11857" data-name="설정 및 도움말">
         <WellsNavigationMenuRow className="[word-break:break-word] content-stretch cursor-pointer flex font-['Noto_Sans_KR:Regular'] font-normal h-[48px] items-center justify-between leading-[1.5] relative shrink-0 text-left w-full whitespace-nowrap" />
-        <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['Noto_Sans_KR:Regular'] font-normal h-[48px] items-center justify-between leading-[1.5] relative shrink-0 text-left w-full whitespace-nowrap" data-node-id="394:2347" data-name="계정 및 보안">
+        <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['Noto_Sans_KR:Regular'] font-normal h-[48px] items-center justify-between leading-[1.5] relative shrink-0 text-left w-full whitespace-nowrap" data-node-id="394:2347" data-name="체험 안내">
           <p className="relative shrink-0 text-[#202d25] text-[14px]" data-node-id="I394:2347;394:2337">
-            계정 및 보안
+            체험 안내
           </p>
           <p className="relative shrink-0 text-[#59665d] text-[16px]" data-node-id="I394:2347;394:2338">
             ›
@@ -141,92 +141,4 @@ function Component() {
 
 return Component;
 })();
-// 프로필 수정 · 닉네임 변경 [모바일] · Figma 389:11881
-const S389_11881 = (() => {
-type WellsFormLabeledInputProps = {
-  className?: string;
-  type?: "Nickname display";
-};
-
-function WellsFormLabeledInput({ className, type = "Nickname display" }: WellsFormLabeledInputProps) {
-  return (
-    <div className={className || "content-stretch flex flex-col items-start overflow-clip p-[6px] relative rounded-[28px] w-[342px]"} data-node-id="394:2355">
-      <div className="content-stretch flex flex-col gap-[7px] items-start overflow-clip relative shrink-0 w-full" data-node-id="394:2351" data-name="이메일">
-        <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[1.5] relative shrink-0 text-[#202d25] text-[12px] whitespace-nowrap" data-node-id="394:2352">
-          닉네임
-        </p>
-        <div className="bg-[#e7f6eb] content-stretch flex flex-col items-start overflow-clip p-[14px] relative rounded-[12px] shrink-0 w-[330px]" data-node-id="394:2353" data-name="이메일 입력">
-          <p className="[word-break:break-word] font-['Noto_Sans_KR:Regular'] font-normal leading-[1.5] relative shrink-0 text-[#202d25] text-[13px] whitespace-nowrap" data-node-id="394:2354">
-            초록이
-          </p>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function Component() {
-  return (
-    <div className="bg-gradient-to-t from-[#f5fcf6] from-[1.248%] relative size-full to-[64.872%] to-white" data-node-id="389:11881" data-name="프로필 수정 · 닉네임 변경 [모바일]">
-      <div className="absolute content-stretch flex flex-col items-start left-[24px] top-[92px] w-[342px]" data-node-id="389:11882" data-name="콘텐츠">
-        <p className="[word-break:break-word] font-['Noto_Sans_KR:Bold'] font-bold leading-[1.5] relative shrink-0 text-[#202d25] text-[23px] whitespace-nowrap" data-node-id="389:11883">
-          닉네임을 수정할수 있어요
-        </p>
-      </div>
-      <div className="[word-break:break-word] absolute content-stretch flex gap-[12px] items-center left-[24px] text-[#202d25] top-[28px] w-[342px]" data-node-id="650:1863" data-name="Wells / Navigation / Screen Header">
-        <button className="block cursor-pointer font-['Noto_Sans_KR:Regular'] font-normal leading-[0] relative shrink-0 text-[22px] text-left whitespace-nowrap" data-node-id="I650:1863;394:2396">
-          <p className="leading-[1.5]">‹</p>
-        </button>
-        <p className="font-['Noto_Sans_KR:Bold'] font-bold leading-[1.5] relative shrink-0 text-[18px] text-center w-[310px]" data-node-id="I650:1863;394:2397">
-          프로필 수정
-        </p>
-      </div>
-      <WellsFormLabeledInput className="absolute content-stretch flex flex-col items-start left-[24px] overflow-clip p-[6px] rounded-[28px] top-[147px] w-[342px]" />
-      <a className="absolute bg-[#14452b] content-stretch cursor-pointer flex h-[48px] items-center justify-center left-[24px] rounded-[25px] top-[252px] w-[342px]" data-node-id="394:2366" data-name="회원가입 / Primary button">
-        <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[1.5] relative shrink-0 text-[14px] text-[color:var(--color-white,white)] text-left whitespace-nowrap" data-node-id="I394:2366;519:2120">
-          변경사항 저장
-        </p>
-      </a>
-    </div>
-  );
-}
-
-return Component;
-})();
-// 프로필 수정 완료 [모바일] · Figma 389:11759
-const S389_11759 = (() => {
-const assetPathPrefix = import.meta.env.BASE_URL + "wells-figma";
-const img = `${assetPathPrefix}/67166fd24a8df890.png`;
-
-function Component() {
-  return (
-    <div className="bg-gradient-to-t from-[#f5fcf6] from-[1.248%] relative size-full to-[64.872%] to-white" data-node-id="389:11759" data-name="프로필 수정 완료 [모바일]">
-      <div className="absolute content-stretch flex flex-col gap-[30px] items-start left-[30px] top-[201px] w-[330px]" data-node-id="389:11760">
-        <div className="content-stretch flex flex-col gap-[12px] items-center relative shrink-0 w-full" data-node-id="389:11761">
-          <div className="relative shrink-0 size-[170px]" data-node-id="394:2368" data-name="ChatGPT 이미지 2026년 10월 23일 오전 11_45_33-4 1">
-            <div className="absolute left-0 size-[170px] top-0" data-node-id="I394:2368;394:3160" data-name="팜이">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img} />
-            </div>
-          </div>
-          <div className="content-stretch flex flex-col items-center justify-center overflow-clip p-[20px] relative rounded-[24px] shrink-0 w-full" data-node-id="389:11763" data-name="환영 안내">
-            <p className="[word-break:break-word] font-['Noto_Sans_KR:Bold'] font-bold h-[40px] leading-[1.5] relative shrink-0 text-[#202d25] text-[23px] text-center w-[290px]" data-node-id="389:11764">
-              닉네임을 수정했어요!
-            </p>
-          </div>
-        </div>
-        <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="389:11765" data-name="계정 안내">
-          <a className="bg-[var(--color-ui-deep-forest,#14452b)] content-stretch cursor-pointer flex h-[45px] items-center justify-center relative rounded-[44px] shrink-0 w-[330px]" data-node-id="394:2373" data-name="로그인으로 돌아가기">
-            <p className="[word-break:break-word] font-['Noto_Sans_KR:Medium'] font-medium leading-[1.5] relative shrink-0 text-[14px] text-left text-white whitespace-nowrap" data-node-id="I394:2373;519:2120">
-              홈으로 돌아가기
-            </p>
-          </a>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-return Component;
-})();
-
-export const screens = {"389:11824":S389_11824,"389:11881":S389_11881,"389:11759":S389_11759};
+export const screens = {'389:11824':S389_11824};

@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { readFileSync } from 'node:fs'
-const repositoryName = process.env.GITHUB_REPOSITORY?.split('/').pop() || 'Wells-Mini-Farm'
+const repositoryName = process.env.GITHUB_REPOSITORY?.split('/').pop() || 'wells'
 
 // Keep the source template independent of the static Pages entry.
 export default defineConfig({

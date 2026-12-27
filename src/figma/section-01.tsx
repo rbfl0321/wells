@@ -821,7 +821,7 @@ Your planet."
 
 return Index;
 })();
-// 전체 메뉴 · 로그인 전 [모바일] · Figma 389:13226
+// 전체 메뉴 · 체험 전 [모바일] · Figma 389:13226
 const S389_13226 = (() => {
 const assetPathPrefix = import.meta.env.BASE_URL + "wells-figma";
 const imgFrame = `${assetPathPrefix}/a52df52c549b6009.svg`;
@@ -906,7 +906,7 @@ function WellsAssetWells({ className }: { className?: string }) {
 
 function Component() {
   return (
-    <div className="bg-white relative size-full" data-node-id="389:13226" data-name="전체 메뉴 · 로그인 전 [모바일]">
+    <div className="bg-white relative size-full" data-node-id="389:13226" data-name="전체 메뉴 · 체험 전 [모바일]">
       <div className="absolute contents left-[16px] top-[19px]" data-node-id="389:13227">
         <div className="absolute h-[62px] left-[16px] top-[19px] w-[358px]" data-node-id="649:1865" data-name="Header / 01 / SOFT CAPSULE">
           <div className="absolute backdrop-blur-[9px] content-stretch drop-shadow-[0px_8px_12px_#1c3b2e0f] flex h-[62px] items-center justify-between left-0 overflow-clip pl-[var(--spacing-20,20px)] pr-[var(--spacing-12,12px)] py-[var(--spacing-0,0px)] rounded-[var(--radius-full,9999px)] top-0 w-[358px]" data-node-id="I649:1865;3:742" data-name="Header / 01 / SOFT CAPSULE">
@@ -941,10 +941,10 @@ function Component() {
         </p>
         <div className="absolute bg-[#dee8e0] h-px left-[23px] top-[717px] w-[344px]" data-node-id="389:13244" data-name="Rectangle" />
         <a className="[word-break:break-word] absolute block cursor-pointer font-['Noto_Sans_KR:Regular'] font-normal leading-[0] left-[28px] text-[15px] text-black top-[740px] whitespace-nowrap" data-node-id="389:13245">
-          <p className="leading-[normal]">로그인</p>
+          <p className="leading-[normal]">체험</p>
         </a>
         <a className="[word-break:break-word] absolute block cursor-pointer font-['Noto_Sans_KR:Regular'] font-normal leading-[0] left-[115px] text-[15px] text-black top-[740px] whitespace-nowrap" data-node-id="389:13246">
-          <p className="leading-[normal]">회원가입</p>
+          <p className="leading-[normal]">체험 안내</p>
         </a>
         <a className="[word-break:break-word] absolute block cursor-pointer font-['Noto_Sans_KR:Bold'] font-bold leading-[0] left-[28px] text-[18px] text-[color:var(--color-leaf-900,#14452b)] top-[337px] tracking-[-4%] w-[295px]" data-node-id="389:13247">
           <p className="leading-[normal]">스마트 제어</p>
@@ -982,7 +982,7 @@ function Component() {
 
 return Component;
 })();
-// 전체 메뉴 · 로그인 후 [모바일] · Figma 389:13269
+// 전체 메뉴 · 체험 후 [모바일] · Figma 389:13269
 const S389_13269 = (() => {
 const assetPathPrefix = import.meta.env.BASE_URL + "wells-figma";
 const imgFrame = `${assetPathPrefix}/a52df52c549b6009.svg`;
@@ -1067,7 +1067,7 @@ function WellsAssetWells({ className }: { className?: string }) {
 
 function Component() {
   return (
-    <div className="bg-white relative size-full" data-node-id="389:13269" data-name="전체 메뉴 · 로그인 후 [모바일]">
+    <div className="bg-white relative size-full" data-node-id="389:13269" data-name="전체 메뉴 · 체험 후 [모바일]">
       <div className="absolute contents left-[16px] top-[19px]" data-node-id="389:13270">
         <div className="absolute h-[62px] left-[16px] top-[19px] w-[358px]" data-node-id="649:1873" data-name="Header / 01 / SOFT CAPSULE">
           <div className="absolute backdrop-blur-[9px] content-stretch drop-shadow-[0px_8px_12px_#1c3b2e0f] flex h-[62px] items-center justify-between left-0 overflow-clip pl-[var(--spacing-20,20px)] pr-[var(--spacing-12,12px)] py-[var(--spacing-0,0px)] rounded-[var(--radius-full,9999px)] top-0 w-[358px]" data-node-id="I649:1873;3:742" data-name="Header / 01 / SOFT CAPSULE">
@@ -1126,7 +1126,7 @@ function Component() {
         <WellsNavigationMyPageLink className="absolute content-stretch cursor-pointer flex gap-[4px] items-center left-[268px] top-[737px]" />
         <a className="absolute content-stretch cursor-pointer flex gap-[23px] items-center left-[28px] top-[739.5px]" data-node-id="389:13308">
           <p className="[word-break:break-word] font-['Noto_Sans_KR:Regular'] font-normal leading-[normal] relative shrink-0 text-[15px] text-black text-left whitespace-nowrap" data-node-id="389:13309">
-            로그아웃
+            체험 종료
           </p>
           <div className="h-[18.5px] relative shrink-0 w-0" data-node-id="389:13310">
             <div className="absolute inset-[0_-0.5px]">
@@ -1134,7 +1134,7 @@ function Component() {
             </div>
           </div>
           <div className="[word-break:break-word] font-['Noto_Sans_KR:Regular'] font-normal leading-[0] relative shrink-0 text-[15px] text-black text-left whitespace-nowrap" data-node-id="389:13311">
-            <p className="leading-[normal]">회원가입</p>
+            <p className="leading-[normal]">체험 안내</p>
           </div>
         </a>
       </div>

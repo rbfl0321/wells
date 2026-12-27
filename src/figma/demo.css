@@ -148,3 +148,17 @@
 
 /* Keep rental validation next to its action, without moving the form or overlaying the button. */
 .wf-rental-validation{position:absolute;left:24px;top:684px;width:342px;height:23px;display:flex;align-items:center;margin:0;font-size:12px;line-height:16px;font-weight:500;color:#a53629;word-break:keep-all;pointer-events:none;z-index:28}
+
+.portfolio-banner{position:sticky;top:0;z-index:10000;margin:auto;max-width:100%;background:#123e2c;color:white;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 5px;gap:3px 10px;line-height:1.55;letter-spacing:-.35px}
+.portfolio-banner span{color:#cafe9f;font-size:12px;font-weight:700}
+.portfolio-banner small{font-size:11px;color:#fff}
+.sample-page{width:min(100%,437px);margin:auto;padding:22px 24px 40px;background:linear-gradient(#e9f5e5,#fff 54%);text-align:center;min-height:calc(100dvh - 38px);word-break:keep-all}
+.sample-page button{border:0;font-weight:700}
+.sample-back{display:block;background:none;color:#235438;font-size:15px;padding:10px 0}
+.sample-page img{display:block;width:48%;height:170px;object-fit:contain;margin:clamp(18px,8vh,72px) auto 22px}
+.sample-page h1{font-size:23px;color:#14452b;letter-spacing:-1px;line-height:1.45}
+.sample-page p{line-height:1.75;color:#47584c;font-size:15px;max-width:300px;margin:14px auto 32px}
+.sample-start{display:block;width:100%;background:#14452b;color:#fff;border-radius:14px;min-height:54px;font-size:16px;margin-bottom:16px}
+.sample-page small{font-size:12px;color:#55655a}
+.sample-questions{position:absolute;left:20px;width:350px;display:flex;gap:6px;z-index:90;padding:4px;background:#fff;border-radius:24px;pointer-events:auto}
+.sample-questions button{flex:1;background:#e5f5ea;border:0;padding:12px 0;color:#14452b;font-size:13px;font-weight:600;border-radius:24px}
